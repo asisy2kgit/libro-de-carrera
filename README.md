@@ -3,10 +3,20 @@
 Este repositorio contiene mi **libro de formación de carrera en programación**.
 
 - Nivel inicial: preparatoria, sin experiencia formal.
-- Nivel objetivo: equivalente a poder iniciar un doctorado en Ciencias de la Computación.
-- Coordinador de carrera: asistente IA (ChatGPT) con referencias tipo CS50x y planes de estudio de universidades.
+- Nivel objetivo: llegar a un nivel equivalente a iniciar un doctorado en Ciencias de la Computación.
+- Coordinador de carrera: asistente IA (ChatGPT), usando como referencia CS50x de Harvard y planes de estudio de universidades de la liga C9 y UNAM.
 
-Cada unidad tendrá:
-- Una página HTML coleccionable en `html-libro/`.
-- Resumen de lo aprendido.
-- Referencia a proyectos y prácticas.
+## Estructura del repositorio
+
+- Carpeta `html-libro/`: páginas HTML coleccionables de cada unidad.
+  - `unidad1.html`: resumen de la Unidad 1 (pensamiento computacional y Git).
+
+## Unidad 1
+
+En esta primera unidad aprendí:
+
+- Qué es un algoritmo y cómo pensar paso a paso.
+- Conceptos básicos de control de versiones con Git.
+- Cómo usar GitHub como inicio de mi portafolio profesional.
+
+Usuario de GitHub: **asisy2kgit**
